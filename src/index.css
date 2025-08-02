@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pacifico: "Pacifico"
+}
+
+.theme1 {
+  @apply bg-white text-gray-800 font-sans;
+}
+
+.theme2 {
+  @apply bg-gray-900 text-white font-serif;
+}
+
+.theme3 {
+  @apply bg-yellow-50 text-purple-900 font-pacifico;
+}
